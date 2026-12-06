@@ -4,7 +4,7 @@
 const path = require("path");
 const fs = require("fs");
 const { createRequire } = require("module");
-const PW_ROOT = process.env.PW_ROOT || "/Users/bertrand/Sites/demo-avant-apres/node_modules/";
+const PW_ROOT = process.env.PW_ROOT || __filename; // playwright resolved from this repo (npm i playwright) or from PW_ROOT
 const { chromium } = createRequire(PW_ROOT)("playwright");
 
 const BASE = process.argv[2] || "http://127.0.0.1:8765/";

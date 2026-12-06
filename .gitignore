@@ -1,0 +1,6 @@
+captures/*.png
+.DS_Store
+__pycache__/
+captures/*.pdf
+publication/
+.deploy-gcs

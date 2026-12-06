@@ -1,0 +1,261 @@
+{
+ "etapes": [
+  {
+   "date": "2017-09-19",
+   "titre": "Arrêté préfectoral fixant le périmètre",
+   "detail": "Le préfet fixe le périmètre du SCoT : Agglomération Pays Basque et Communauté de communes du Seignanx.",
+   "pdf": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_20170919_arrete_perimetre_20261008.pdf"
+  },
+  {
+   "date": "2018-12-18",
+   "titre": "Lancement de l'élaboration du SCoT",
+   "detail": "Le Conseil syndical lance l'élaboration du SCoT et fixe les modalités de concertation.",
+   "pdf": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_20181218_delib_prescription_20261008.pdf"
+  },
+  {
+   "date": "2021-10-28",
+   "titre": "Débat sur le Projet d'aménagement stratégique",
+   "detail": "Débat en Conseil syndical sur les orientations du projet (PAS).",
+   "pdf": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_20211028_debat_pas_20261008.pdf"
+  },
+  {
+   "date": "2024-07-18",
+   "titre": "Débat sur le Projet d'aménagement stratégique",
+   "detail": "Débat en Conseil syndical sur les orientations du projet (PAS).",
+   "pdf": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_20240718_debat_pas_20261008.pdf",
+   "delib_id": "Debat_sur_le_PAS",
+   "delib_url": "https://www.scot-pbs.fr/wp-content/uploads/2024/09/Debat_sur_le_PAS.pdf"
+  },
+  {
+   "date": "2025-01-30",
+   "titre": "Arrêt du projet de SCoT",
+   "detail": "Le projet de SCoT est arrêté et le bilan de la concertation tiré ; il part en consultation.",
+   "pdf": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_20250130_delib_arret_20261008.pdf",
+   "delib_id": "Arret_du_projet_de_SCoT_-_Bilan_de_la_concertation",
+   "delib_url": "https://www.scot-pbs.fr/wp-content/uploads/2025/02/Arret_du_projet_de_SCoT_-_Bilan_de_la_concertation.pdf"
+  },
+  {
+   "date": "2025-12-11",
+   "titre": "Approbation",
+   "detail": "Le Conseil syndical approuve le SCoT (OJ n°3), après prise en compte des avis recueillis sur le projet arrêté ; transmis au contrôle de légalité le 17/12/2025.",
+   "pdf": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_20251211_delib_approbation_20261008.pdf",
+   "annexes": [
+    {
+     "titre": "Avis de l'autorité environnementale",
+     "pdf": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_20251217_avis_eval_env_20261008.pdf"
+    },
+    {
+     "titre": "Avis des personnes publiques associées",
+     "pdf": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_20251217_avis_ppa_20261008.pdf"
+    }
+   ],
+   "delib_id": "Approbation_du_SCoT_PBS",
+   "delib_url": "https://www.scot-pbs.fr/wp-content/uploads/2025/12/Approbation_du_SCoT_PBS.pdf"
+  },
+  {
+   "date": "2026-02-13",
+   "titre": "Suspension partielle par le préfet",
+   "detail": "Au titre du contrôle de légalité (art. L. 143-25 du code de l'urbanisme), le préfet suspend le caractère exécutoire du SCoT sur des points localisés de la loi Littoral, sans remettre en cause l'économie du projet.",
+   "source": "délibération du 08/10/2026, OJ n°9"
+  },
+  {
+   "date": "2026-10-08",
+   "titre": "Évolution du SCoT demandée par le préfet",
+   "detail": "Le Conseil syndical intègre les évolutions convenues avec l'État (loi Littoral) : secteurs requalifiés à Bidart, Anglet et Bayonne, coupures d'urbanisation précisées entre Biarritz et Bidart et sur la Corniche (Ciboure, Urrugne, Hendaye), densification encadrée dans les espaces proches du rivage, zone portuaire de Tarnos, cartes rendues opposables. Le préfet lève alors la suspension partielle.",
+   "pdf": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_20261008_delib_approbation_20261008.pdf",
+   "communes": [
+    "64125",
+    "64024",
+    "64102",
+    "64122",
+    "64189",
+    "64545",
+    "64260",
+    "40312"
+   ],
+   "delib_id": "OJ09_Evolution_du_SCoT",
+   "delib_url": "https://www.scot-pbs.fr/wp-content/uploads/2026/10/OJ09_Evolution_du_SCoT.pdf"
+  },
+  {
+   "date": "2026-10-15",
+   "titre": "Mise en ligne sur le Géoportail de l'urbanisme",
+   "detail": "Le SCoT en vigueur est publié sur le Géoportail, où il est opposable.",
+   "source": "Géoportail de l'urbanisme"
+  }
+ ],
+ "source": "https://www.geoportail-urbanisme.gouv.fr/document/by-id/344b800b319042f8c1dc811b11c5c973",
+ "doc_id": "344b800b319042f8c1dc811b11c5c973",
+ "partition": "scot_256404278",
+ "titre": "Schéma de Cohérence Territorial (SCoT) DU PAYS BASQUE ET DU SEIGNANX",
+ "producteur": "SYNDICAT MIXTE DU SCOT PAYS BASQUE & SEIGNANX",
+ "statut": "EN_VIGUEUR",
+ "publication": "15/10/2026 16:54:45",
+ "nom_normalise": "256404278_SCOT_20261008",
+ "bbox": [
+  -1.792351,
+  42.9507365,
+  -0.7458919,
+  43.5888638
+ ],
+ "pieces": [
+  {
+   "fichier": "256404278_20170919_arrete_perimetre_20261008.pdf",
+   "titre": "Arrêté préfectoral de délimitation ou de modification du périmètre",
+   "rubrique": "Procédures",
+   "cle": "arrete_perimetre",
+   "url": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_20170919_arrete_perimetre_20261008.pdf",
+   "date": "2017-09-19",
+   "etape": "Arrêté préfectoral fixant le périmètre"
+  },
+  {
+   "fichier": "256404278_20181218_delib_prescription_20261008.pdf",
+   "titre": "Délibération de prescription",
+   "rubrique": "Procédures",
+   "cle": "delib_prescription",
+   "url": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_20181218_delib_prescription_20261008.pdf",
+   "date": "2018-12-18",
+   "etape": "Lancement de l'élaboration du SCoT"
+  },
+  {
+   "fichier": "256404278_20211028_debat_pas_20261008.pdf",
+   "titre": "Debat pas",
+   "rubrique": "Procédures",
+   "cle": "debat_pas",
+   "url": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_20211028_debat_pas_20261008.pdf",
+   "date": "2021-10-28",
+   "etape": "Débat sur le Projet d'aménagement stratégique"
+  },
+  {
+   "fichier": "256404278_20240718_debat_pas_20261008.pdf",
+   "titre": "Debat pas",
+   "rubrique": "Procédures",
+   "cle": "debat_pas",
+   "url": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_20240718_debat_pas_20261008.pdf",
+   "date": "2024-07-18",
+   "etape": "Débat sur le Projet d'aménagement stratégique"
+  },
+  {
+   "fichier": "256404278_20250130_delib_arret_20261008.pdf",
+   "titre": "Délibération d’arrêt du SCoT",
+   "rubrique": "Procédures",
+   "cle": "delib_arret",
+   "url": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_20250130_delib_arret_20261008.pdf",
+   "date": "2025-01-30",
+   "etape": "Arrêt du projet de SCoT"
+  },
+  {
+   "fichier": "256404278_20251211_delib_approbation_20261008.pdf",
+   "titre": "Délibération d’approbation",
+   "rubrique": "Procédures",
+   "cle": "delib_approbation",
+   "url": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_20251211_delib_approbation_20261008.pdf",
+   "date": "2025-12-11",
+   "etape": "Approbation",
+   "objet_pdf": "Envoyé en préfecture le 17/12/2025 Reçu en le 17/12/2025 Syndicat Mixte du SCoT du Pays Basque etpréfecture du Seignanx 64 avenue Duvergier de Hauranne - 64100 BAYONNE Publié le - Tél : 05.59.74.02.57 ID : 064-256404278-"
+  },
+  {
+   "fichier": "256404278_20251217_avis_eval_env_20261008.pdf",
+   "titre": "Avis de la commission d’évaluation environnementale",
+   "rubrique": "Procédures",
+   "cle": "avis_eval_env",
+   "url": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_20251217_avis_eval_env_20261008.pdf",
+   "date": "2025-12-17",
+   "etape": "Avis de l'autorité environnementale"
+  },
+  {
+   "fichier": "256404278_20251217_avis_ppa_20261008.pdf",
+   "titre": "Avis des personnes publiques associées",
+   "rubrique": "Procédures",
+   "cle": "avis_ppa",
+   "url": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_20251217_avis_ppa_20261008.pdf",
+   "date": "2025-12-17",
+   "etape": "Avis des personnes publiques associées"
+  },
+  {
+   "fichier": "256404278_20261008_delib_approbation_20261008.pdf",
+   "titre": "Délibération d’approbation",
+   "rubrique": "Procédures",
+   "cle": "delib_approbation",
+   "url": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_20261008_delib_approbation_20261008.pdf",
+   "date": "2026-10-08",
+   "etape": "Approbation",
+   "objet_pdf": "è Envoyé en préfecture le 13/10/2026 Reçu en le 13/10/2026 Syndicat Mixte du SCoT du Pays Basque etpréfecture du Seignanx 64 avenue Duvergier de Hauranne - 64100 BAYONNE Publié le - Tél : 05.59.74.02.57 ID : 064-25640427"
+  },
+  {
+   "fichier": "256404278_procedure_20261008.pdf",
+   "titre": "Procédure",
+   "rubrique": "Procédures",
+   "cle": "procedure",
+   "url": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_procedure_20261008.pdf"
+  },
+  {
+   "fichier": "256404278_daac_20261008.pdf",
+   "titre": "Document d'aménagement artisanal et commercial",
+   "rubrique": "Pièces du SCoT",
+   "cle": "daac",
+   "url": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_daac_20261008.pdf",
+   "court": "DAACL",
+   "ordre": 2
+  },
+  {
+   "fichier": "256404278_doo_20261008.pdf",
+   "titre": "Document d'orientation et d'objectifs",
+   "rubrique": "Pièces du SCoT",
+   "cle": "doo",
+   "url": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_doo_20261008.pdf",
+   "court": "DOO",
+   "ordre": 1
+  },
+  {
+   "fichier": "256404278_pas_20261008.pdf",
+   "titre": "Projet d'aménagement stratégique",
+   "rubrique": "Pièces du SCoT",
+   "cle": "pas",
+   "url": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_pas_20261008.pdf",
+   "court": "PAS",
+   "ordre": 0
+  },
+  {
+   "fichier": "256404278_consommation_espace_20261008.pdf",
+   "titre": "Analyse de la consommation d'espace",
+   "rubrique": "Annexes",
+   "cle": "consommation_espace",
+   "url": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_consommation_espace_20261008.pdf"
+  },
+  {
+   "fichier": "256404278_diagnostic_20261008.pdf",
+   "titre": "Diagnostic",
+   "rubrique": "Annexes",
+   "cle": "diagnostic",
+   "url": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_diagnostic_20261008.pdf"
+  },
+  {
+   "fichier": "256404278_etat_initial_environnement_20261008.pdf",
+   "titre": "Etat initial environnement",
+   "rubrique": "Annexes",
+   "cle": "etat_initial_environnement",
+   "url": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_etat_initial_environnement_20261008.pdf"
+  },
+  {
+   "fichier": "256404278_evaluation_environnementale_20261008.pdf",
+   "titre": "Evaluation environnementale",
+   "rubrique": "Annexes",
+   "cle": "evaluation_environnementale",
+   "url": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_evaluation_environnementale_20261008.pdf"
+  },
+  {
+   "fichier": "256404278_justification_choix_20261008.pdf",
+   "titre": "Justification des choix",
+   "rubrique": "Annexes",
+   "cle": "justification_choix",
+   "url": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_justification_choix_20261008.pdf"
+  },
+  {
+   "fichier": "256404278_programme_actions_20261008.pdf",
+   "titre": "Programme actions",
+   "rubrique": "Annexes",
+   "cle": "programme_actions",
+   "url": "https://www.geoportail-urbanisme.gouv.fr/api/document/344b800b319042f8c1dc811b11c5c973/files/256404278_programme_actions_20261008.pdf"
+  }
+ ]
+}

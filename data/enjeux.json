@@ -1,0 +1,92 @@
+{
+ "enjeux": {
+  "inondation": {
+   "label": "Débordement de cours d'eau",
+   "court": "Inondation",
+   "couleur": "#2563EB",
+   "icone": "〰"
+  },
+  "ruissellement": {
+   "label": "Ruissellement et coulées de boue",
+   "court": "Ruissellement",
+   "couleur": "#0EA5E9",
+   "icone": "⟱"
+  },
+  "submersion": {
+   "label": "Submersion marine",
+   "court": "Submersion",
+   "couleur": "#7C3AED",
+   "icone": "≋"
+  },
+  "erosion_cotiere": {
+   "label": "Recul du trait de côte",
+   "court": "Trait de côte",
+   "couleur": "#F97316",
+   "icone": "⌓"
+  },
+  "chaleur": {
+   "label": "Surchauffe urbaine",
+   "court": "Chaleur",
+   "couleur": "#EF4444",
+   "icone": "☀"
+  },
+  "biodiversite": {
+   "label": "Biodiversité et continuités",
+   "court": "Biodiversité",
+   "couleur": "#16A34A",
+   "icone": "❦"
+  },
+  "eau": {
+   "label": "Ressource en eau et qualité",
+   "court": "Eau",
+   "couleur": "#0891B2",
+   "icone": "◎"
+  },
+  "erosion_sols": {
+   "label": "Érosion et santé des sols",
+   "court": "Sols",
+   "couleur": "#A16207",
+   "icone": "⬚"
+  },
+  "mouvement_terrain": {
+   "label": "Mouvements de terrain et falaises",
+   "court": "Falaises",
+   "couleur": "#78716C",
+   "icone": "⛰"
+  },
+  "feu": {
+   "label": "Feux de forêt et de landes",
+   "court": "Feux",
+   "couleur": "#DC2626",
+   "icone": "🔥"
+  },
+  "carbone": {
+   "label": "Stockage de carbone",
+   "court": "Carbone",
+   "couleur": "#065F46",
+   "icone": "✦"
+  }
+ },
+ "contextes": {
+  "urbain": {
+   "label": "Urbain",
+   "desc": "communes urbaines denses ou intermédiaires (grille de densité INSEE)"
+  },
+  "periurbain": {
+   "label": "Périurbain",
+   "desc": "communes rurales périurbaines (grille de densité INSEE)"
+  },
+  "littoral": {
+   "label": "Littoral",
+   "desc": "12 communes soumises à la loi Littoral (classement Cerema) et communes exposées au recul du trait de côte"
+  },
+  "rural": {
+   "label": "Rural et agricole",
+   "desc": "communes rurales non périurbaines hors loi Montagne"
+  },
+  "montagne": {
+   "label": "Montagne",
+   "desc": "61 communes soumises à la loi Montagne (classement Cerema)"
+  }
+ }
+}

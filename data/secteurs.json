@@ -1,0 +1,62 @@
+[
+  {
+    "id": "adour",
+    "titre": "Estuaire de l'Adour — Bayonne, Anglet, Tarnos, Boucau",
+    "contexte": "urbain",
+    "enjeux": ["inondation", "submersion", "ruissellement", "chaleur"],
+    "accroche": "Le cœur urbain du territoire, entre Adour et Nive : débordement, submersion marine et îlots de chaleur se superposent sur les tissus les plus denses.",
+    "faits": [
+      "TRI « Côtier basque » : aléa débordement et submersion cartographiés (Géorisques).",
+      "Bayonne : 25 arrêtés CatNat depuis 1982, dont 14 inondations (GASPAR).",
+      "Mouguerre et Villefranque, en amont sur la Nive : 27 arrêtés CatNat chacun."
+    ],
+    "solutions": ["parc-inondable", "desimpermeabilisation", "noues", "zones-humides", "arbres-canopee", "toitures-vegetalisees"],
+    "camera": {"center": [-1.47, 43.5], "zoom": 12.2, "pitch": 62, "bearing": -35},
+    "communes": ["64102", "64024", "40312", "64140"]
+  },
+  {
+    "id": "cote-sud",
+    "titre": "Côte basque sud — Saint-Jean-de-Luz, Ciboure, Hendaye, Bidart",
+    "contexte": "littoral",
+    "enjeux": ["submersion", "erosion_cotiere", "mouvement_terrain", "biodiversite"],
+    "accroche": "Falaises du flysch, baies urbanisées et estuaires de la Nivelle et de l'Untxin : le littoral concentre recul du trait de côte, submersion et pression foncière.",
+    "faits": [
+      "6 communes de la côte basque figurent sur la liste nationale des communes exposées au recul du trait de côte (Anglet, Biarritz, Bidart, Ciboure, Guéthary, Saint-Jean-de-Luz).",
+      "Saint-Jean-de-Luz : 24 arrêtés CatNat depuis 1982, dont 5 « chocs mécaniques liés à l'action des vagues » (GASPAR).",
+      "Le DOO consacre sa partie 3 à la traduction locale de la loi Littoral ; le programme d'actions (2.11) ouvre la réflexion sur la relocalisation."
+    ],
+    "solutions": ["dunes", "falaises", "repli-strategique", "marais-retrolittoraux", "berges-genie-vegetal"],
+    "camera": {"center": [-1.665, 43.395], "zoom": 12.6, "pitch": 64, "bearing": 25},
+    "communes": ["64483", "64189", "64260", "64125", "64249", "64545"]
+  },
+  {
+    "id": "basse-navarre",
+    "titre": "Basse-Navarre et Pays de Bidache — vallées de la Bidouze et de la Joyeuse",
+    "contexte": "rural",
+    "enjeux": ["inondation", "ruissellement", "erosion_sols", "eau", "biodiversite"],
+    "accroche": "Bocage, prairies et maïs sur des coteaux pentus : les crues rapides et le ruissellement agricole appellent des solutions à l'échelle des bassins versants.",
+    "faits": [
+      "Bidache : 22 arrêtés CatNat, dont 13 inondations ; Saint-Palais couvert par l'atlas des zones inondables (GASPAR).",
+      "Atlas des zones inondables disponible pour 85 des 166 communes du SCoT.",
+      "La BD Haie de l'IGN permet de mesurer le maillage bocager existant (couche « Haies »)."
+    ],
+    "solutions": ["haies-bocage", "zones-tampon-tete-bassin", "champs-expansion-crues", "ripisylves", "agroforesterie-sols"],
+    "camera": {"center": [-1.03, 43.35], "zoom": 11.4, "pitch": 58, "bearing": -12},
+    "communes": ["64493", "64123", "64161"]
+  },
+  {
+    "id": "soule",
+    "titre": "Soule et haute montagne — Tardets, Larrau, Sainte-Engrâce",
+    "contexte": "montagne",
+    "enjeux": ["eau", "carbone", "biodiversite", "inondation", "feu"],
+    "accroche": "Têtes de bassin, tourbières, estives et forêts : la montagne basque est le château d'eau du territoire et son principal puits de carbone.",
+    "faits": [
+      "61 communes du SCoT sont soumises à la loi Montagne (dossier de presse du SCoT, 2026).",
+      "Risques DDRM en Soule : crue torrentielle, mouvement de terrain, avalanche, feu de forêt (GASPAR).",
+      "Le programme d'actions 2.2 vise la connaissance des sols et des puits de carbone."
+    ],
+    "solutions": ["tourbieres", "pastoralisme-landes", "ripisylves", "zones-tampon-tete-bassin", "agroforesterie-sols"],
+    "camera": {"center": [-0.93, 43.03], "zoom": 11.3, "pitch": 66, "bearing": 155},
+    "communes": ["64316", "64371", "64533", "64475"]
+  }
+]
